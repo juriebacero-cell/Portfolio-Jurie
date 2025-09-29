@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jurie Jane Palon | Virtual Assistant Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom styles for the portfolio */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fb; /* Very light subtle background */
+        }
+        .section-card {
+            background-color: #ffffff;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease-in-out;
+        }
+        .section-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+        }
+        .skill-badge {
+            background-color: #e5e7eb;
+            color: #4b5563;
+        }
+        .primary-heading {
+            color: #1f2937;
+        }
+        .accent-color {
+            color: #10b981; /* Emerald green accent */
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto">
+        <!-- HEADER / CONTACT SECTION -->
+        <header class="text-center mb-8 p-6 rounded-xl bg-white shadow-lg">
+            <h1 class="text-4xl sm:text-5xl font-extrabold primary-heading mb-1">JURIE JANE PALON</h1>
+            <p class="text-xl sm:text-2xl font-light accent-color mb-4">Virtual Assistant | Service Cloud Supervisor</p>
+
+            <div class="flex flex-wrap justify-center space-y-2 sm:space-y-0 sm:space-x-8 text-gray-600">
+                <span class="flex items-center text-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 accent-color" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    Quezon City, Philippines
+                </span>
+                <span class="flex items-center text-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 accent-color" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    jurie.bacero@gmail.com
+                </span>
+                <span class="flex items-center text-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 accent-color" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    +63 917 872 5885
+                </span>
+            </div>
+        </header>
+
+        <!-- ABOUT ME / PROFILE SUMMARY -->
+        <section class="mb-8 p-6 section-card rounded-xl">
+            <h2 class="text-2xl font-bold primary-heading mb-3 flex items-center">
+                <span class="accent-color text-3xl mr-2">i</span> Profile Summary
+            </h2>
+            <p class="text-gray-700 leading-relaxed">
+                I am an experienced **Virtual Assistant** and **Service Cloud Supervisor** with a strong background in customer service, CRM management, and administrative support. With over **10 years of professional experience** across the hospitality, BPO, and IT industries, I excel in technical troubleshooting, data management, and client relations. My primary goal is to deliver exceptional support that helps businesses run smoothly and efficiently.
+            </p>
+        </section>
+
+        <!-- CORE EXPERTISE & TECHNICAL SKILLS -->
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+            <section class="p-6 section-card rounded-xl">
+                <h2 class="text-2xl font-bold primary-heading mb-4 flex items-center">
+                    <span class="accent-color text-3xl mr-2">💻</span> Technical Systems
+                </h2>
+                <div class="space-y-3">
+                    <p class="font-semibold text-gray-800">CRM & Support Systems (Salesforce Mastery)</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Salesforce (Expert)</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">ConnectWise</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Omni</span>
+                    </div>
+
+                    <p class="font-semibold text-gray-800 pt-2">Communication & Cloud/Phone Systems</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">RingCentral</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Dialpad</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Phone.com</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Broadvoice</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Clouddial</span>
+                    </div>
+
+                    <p class="font-semibold text-gray-800 pt-2">Other Tools</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">GoDaddy</span>
+                        <span class="skill-badge text-sm px-3 py-1 rounded-full font-medium">Eagle Eye Portal (CCTV)</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="p-6 section-card rounded-xl">
+                <h2 class="text-2xl font-bold primary-heading mb-4 flex items-center">
+                    <span class="accent-color text-3xl mr-2">✨</span> Core Expertise
+                </h2>
+                <ul class="space-y-2 text-gray-700 list-disc list-inside">
+                    <li class="pl-2">CRM Management (<span class="font-semibold">Salesforce, ConnectWise</span>)</li>
+                    <li class="pl-2">Advanced **Technical Troubleshooting**</li>
+                    <li class="pl-2">Data Management & **Order Processing**</li>
+                    <li class="pl-2">Calendar & Email Management</li>
+                    <li class="pl-2">Customer Support (<span class="font-semibold">Phone, Chat, Email</span>)</li>
+                    <li class="pl-2">Reservations & Event Coordination (Hospitality)</li>
+                    <li class="pl-2">Social Media & Online Research</li>
+                    <li class="pl-2">Administrative & Office Tasks</li>
+                </ul>
+                
+                <h3 class="text-xl font-bold primary-heading mt-6 mb-2">Professional Strengths</h3>
+                <ul class="space-y-2 text-gray-700 list-disc list-inside">
+                    <li class="pl-2">Strong **multitasking** and **organizational skills**.</li>
+                    <li class="pl-2">Excellent **problem-solving** and **client service abilities**.</li>
+                    <li class="pl-2">Adaptable to diverse industries (IT, BPO, Hospitality).</li>
+                </ul>
+            </section>
+        </div>
+        
+        <!-- PROFESSIONAL EXPERIENCE -->
+        <section class="mb-8 p-6 section-card rounded-xl">
+            <h2 class="text-2xl font-bold primary-heading mb-4 flex items-center">
+                <span class="accent-color text-3xl mr-2">🏢</span> Professional Experience
+            </h2>
+
+            <!-- Experience 1: ITD Solutions Inc. -->
+            <div class="mb-4 pb-4 border-b border-gray-100">
+                <h3 class="text-xl font-semibold text-gray-800">Service Cloud Supervisor | Virtual Assistant</h3>
+                <p class="text-md font-medium accent-color">ITD Solutions Inc. <span class="text-gray-500 font-normal ml-2">(2020 – 2024)</span></p>
+                <ul class="text-gray-700 list-disc list-inside mt-2 space-y-1">
+                    <li class="pl-2">Supervised service cloud operations, focusing on efficiency and high client satisfaction.</li>
+                    <li class="pl-2">Managed high-volume emails, phone calls, and critical order processing functions.</li>
+                    <li class="pl-2">Oversaw data analysis and led technical troubleshooting efforts.</li>
+                </ul>
+            </div>
+
+            <!-- Experience 2: Havenport LLC -->
+            <div class="mb-4 pb-4 border-b border-gray-100">
+                <h3 class="text-xl font-semibold text-gray-800">Virtual Assistant / Office Manager</h3>
+                <p class="text-md font-medium accent-color">Havenport LLC <span class="text-gray-500 font-normal ml-2">(2019 – 2020)</span></p>
+                <ul class="text-gray-700 list-disc list-inside mt-2 space-y-1">
+                    <li class="pl-2">Monitored social media and industry trends relevant to the company.</li>
+                    <li class="pl-2">Handled client files, administrative tasks, and detailed records tracking.</li>
+                    <li class="pl-2">Provided reliable phone and email support.</li>
+                </ul>
+            </div>
+
+            <!-- Experience 3: Astoria Plaza / Astoria Boracay (Highlighting Hospitality) -->
+            <div class="mb-4">
+                <h3 class="text-xl font-semibold text-gray-800">Customer Service / Reservation Officer (Hospitality Focus)</h3>
+                <p class="text-md font-medium accent-color">Astoria Plaza / Astoria Boracay <span class="text-gray-500 font-normal ml-2">(2012 – 2017)</span></p>
+                <ul class="text-gray-700 list-disc list-inside mt-2 space-y-1">
+                    <li class="pl-2">Managed comprehensive hotel reservations, guest services, and event coordination.</li>
+                    <li class="pl-2">Handled all financial documentation: invoicing, Statement of Accounts (SOA), receipts, and booking confirmations.</li>
+                </ul>
+            </div>
+            
+            <p class="text-sm text-gray-500 mt-4">*(Additional roles at Customer Frontline Solutions Inc. and VXI Global Inc. also contributed to BPO and Technical Support expertise.)*</p>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="p-6 section-card rounded-xl">
+            <h2 class="text-2xl font-bold primary-heading mb-4 flex items-center">
+                <span class="accent-color text-3xl mr-2">📚</span> Education
+            </h2>
+            <div class="flex justify-between items-start">
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-800">Bachelor of Science in Hotel and Restaurant Management</h3>
+                    <p class="text-gray-600">Colegio De San Lorenzo</p>
+                </div>
+                <p class="text-gray-500 font-medium">(2009 – 2012)</p>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="mt-8 text-center text-gray-500 text-sm p-4">
+            &copy; 2024 Jurie Jane Palon Portfolio. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
